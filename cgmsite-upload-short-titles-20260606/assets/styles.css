@@ -403,6 +403,34 @@ h3 {
   margin: 18px 0 0;
 }
 
+.article-photo {
+  margin: 28px 0;
+}
+
+.article-photo img {
+  aspect-ratio: 4 / 3;
+  background: var(--gray-50);
+  border-radius: 8px;
+  height: auto;
+  object-fit: cover;
+  width: 100%;
+}
+
+.article-photo-grid {
+  display: grid;
+  gap: 14px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin: 28px 0;
+}
+
+.article-photo-grid--three {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.article-photo-grid .article-photo {
+  margin: 0;
+}
+
 .numbered-line {
   border-left: 4px solid var(--accent);
   font-weight: 700;
@@ -558,5 +586,10 @@ h3 {
   .article-body {
     border-left-width: 4px;
     padding: 30px 20px;
+  }
+
+  .article-photo-grid,
+  .article-photo-grid--three {
+    grid-template-columns: 1fr;
   }
 }
